@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* light theme */
+@theme {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f4f5;
+  --bg-tertiary: #e4e4e7;
+  --bg-sidebar: #fafafa;
+  --bg-chat: #ffffff;
+  --bg-input: #f4f4f5;
+  --bg-input-focus: #ffffff;
+  --bg-user-bubble: #18181b;
+  --bg-ai-bubble: #f4f4f5;
+  --bg-hover: #f4f4f5;
+  --bg-active: #ebebef;
+  --bg-empty: #fafafa;
+
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-tertiary: #a1a1aa;
+  --text-on-dark: #ffffff;
+  --text-on-user-bubble: #ffffff;
+  --text-on-ai-bubble: #18181b;
+
+  --border-primary: #e4e4e7;
+  --border-secondary: #f4f4f5;
+
+  --accent: #18181b;
+  --accent-hover: #27272a;
+  --text-on-accent: #ffffff;
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.06);
+
+  --input-ring: #d4d4d8;
+}
+
+/* ─── Dark Theme ─── */
+[data-theme="dark"] {
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #171717;
+  --bg-tertiary: #262626;
+  --bg-sidebar: #0f0f0f;
+  --bg-chat: #0a0a0a;
+  --bg-input: #1c1c1e;
+  --bg-input-focus: #262626;
+  --bg-user-bubble: #e4e4e7;
+  --bg-ai-bubble: #1c1c1e;
+  --bg-hover: #1a1a1a;
+  --bg-active: #262626;
+  --bg-empty: #0f0f0f;
+
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-tertiary: #71717a;
+  --text-on-dark: #ffffff;
+  --text-on-user-bubble: #18181b;
+  --text-on-ai-bubble: #e4e4e7;
+
+  --border-primary: #262626;
+  --border-secondary: #1a1a1a;
+
+  --accent: #ffffff;
+  --accent-hover: #e4e4e7;
+  --text-on-accent: #18181b;
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.2);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.3);
+
+  --input-ring: #3f3f46;
+}
+
+
+.chat-header {
+  height: 4rem;
+
+}
+
+.icon-wrapper {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  margin: 0 1.5rem;
+  font-size:2rem;
+  font-weight: 100;
+}
+
+.chat-persona-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem
+}
+
+.description-wrapper > .name {
+  color: var(--text-primary);
+}
+
+.description-wrapper > .about {
+  font-size: 0.8em;
+  color: var(--text-secondary);
+}
